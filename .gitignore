@@ -1,0 +1,104 @@
+# 🤖 AI Creative Automation - Git Ignore
+
+# 🐍 Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 🤖 Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# 🎬 Generated Media
+*.mp4
+*.avi
+*.mov
+*.wav
+*.mp3
+*.flac
+*.aac
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.svg
+
+# 📁 Temporary Directories
+temp/
+tmp/
+*.tmp
+*.temp
+
+# 📊 Logs
+*.log
+logs/
+
+# 🔐 Environment Variables
+.env
+.venv
+config.ini
+secrets.json
+
+# 💻 IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 🖥️ OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 📦 Package Files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# 🧪 Test Files
+.coverage
+.pytest_cache/
+.tox/
+htmlcov/
+.coverage.*
+
+# 🔧 Tool Specific
+openshot_projects/
+blender_temp/
+gimp_temp/
+audacity_temp/
+ai_cache/
+model_cache/
+
+# 📱 Large Files
+*.large
+*.huge
